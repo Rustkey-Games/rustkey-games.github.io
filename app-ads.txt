@@ -1,4 +1,4 @@
 # app-ads.txt for Rustkey Games
-# No ad partner is authorized yet: the games have no ads.
-# When you start using AdMob, replace the X's with your own publisher ID and remove the "# " from the next line:
+# The AdMob publisher ID is not filled in yet.
+# Replace the X's with your own publisher ID and remove the "# " from the next line:
 # google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
