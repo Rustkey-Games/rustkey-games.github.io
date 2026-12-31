@@ -1,4 +1,6 @@
 # app-ads.txt for Rustkey Games
-# The AdMob publisher ID is not filled in yet.
-# Replace the X's with your own publisher ID and remove the "# " from the next line:
+# The IDs are not filled in yet. Put in your own ID and remove the "# " at the start of the line.
+# Google AdMob, publisher ID:
 # google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Meta Audience Network, property ID:
+# facebook.com, XXXXXXXXXXXXXXXX, RESELLER, c3e20eee3f780d68
