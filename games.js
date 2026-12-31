@@ -8,7 +8,7 @@
 */
 window.RUSTKEY = {
   // Shown on the Contact, Privacy and Terms pages. Leave empty to hide it.
-  email: "",
+  email: "rustkeygames@gmail.com",
 
   games: [
     {
