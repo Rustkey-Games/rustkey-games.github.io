@@ -33,6 +33,16 @@ window.RUSTKEY = {
       art: "assets/games/orbiris/ship.webp",
       colors: { back: "#5a2bd6", ink: "#ffffff", door: "#2fd07a", button: "#ffd12e", buttonInk: "#1b1450" },
       scene: "tunnel"
+    },
+    {
+      id: "latku-panda",
+      name: "Latku Panda",
+      playUrl: "",
+      line: "A small panda hangs from a red balloon and floats home past the stone peaks. Slide a finger to steer around birds, storm clouds and a paper dragon.",
+      facts: "Balloon ride for one finger.",
+      logo: "",
+      art: "assets/games/latku-panda/panda.webp",
+      colors: { back: "#7be0c3", ink: "#1b1450", door: "#ff4a4f", button: "#ffd12e", buttonInk: "#1b1450" }
     }
   ]
 };
